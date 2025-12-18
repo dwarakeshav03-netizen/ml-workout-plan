@@ -1,0 +1,31 @@
+age,weight,goal,level,duration_minutes,workout_plan,workout_description,calories_burned
+25,70,weight_loss,beginner,30,Cardio + Yoga,"10 mins brisk walking, 10 mins jumping jacks, 10 mins beginner yoga stretches",200
+30,80,muscle_gain,advanced,60,Weight Training + HIIT,"30 mins weight lifting (chest, back), 20 mins HIIT, 10 mins cool down",500
+22,60,flexibility,beginner,40,Yoga + Stretching,"15 mins stretching, 20 mins yoga poses, 5 mins breathing",150
+28,75,weight_loss,intermediate,45,Cardio + Bodyweight,"20 mins run, 15 mins squats & push-ups, 10 mins stretching",350
+35,90,muscle_gain,intermediate,50,Weights + Resistance Bands,"25 mins resistance bands, 20 mins dumbbells, 5 mins mobility",400
+32,65,flexibility,advanced,60,Pilates + Yoga,"30 mins pilates, 20 mins yoga flows, 10 mins meditation",300
+29,85,weight_loss,advanced,50,Circuit Cardio,"5 rounds: jump rope, climbers, squats, side planks, jogging",420
+40,95,muscle_gain,beginner,40,Light Resistance Intro,"15 mins resistance bands, 15 mins bodyweight, 10 mins walking",280
+21,55,weight_loss,beginner,25,Walking + Light Stretch,"15 mins walk, 10 mins stretching",120
+33,78,muscle_gain,intermediate,55,Push Pull Split,"Back & biceps (25m), Chest & triceps (25m), Stretch (5m)",410
+26,68,flexibility,intermediate,35,Yoga Core Flow,"20 mins yoga poses for core, 15 mins breathing",180
+31,82,weight_loss,advanced,60,HIIT Burn,"40 mins HIIT (plank jumps, jump squats, sprints), 20 mins cool down",520
+37,92,muscle_gain,intermediate,50,Upper Body Focus,"Dumbbells for arms/back (30m), Pushups + plank (20m)",400
+45,100,flexibility,beginner,30,Chair Yoga,"Seated stretches, breathing techniques, light twisting",130
+24,63,weight_loss,intermediate,40,Boxing Basics,"20 mins shadow boxing, 10 mins jump rope, 10 mins abs",300
+29,70,flexibility,advanced,45,Power Yoga,"Flow yoga (sun salutation + cobra), deep breathing",250
+34,76,muscle_gain,advanced,60,Full Body Strength,"30m squats, lunges, pushups, 30m weighted sets",500
+36,80,weight_loss,advanced,50,Outdoor Bootcamp,"5 rounds: hill run, burpees, mountain climbers, push-ups",450
+23,66,flexibility,beginner,35,Yoga for Desk Job,"Neck rolls, shoulder circles, hamstring & hip openers",140
+38,88,muscle_gain,intermediate,45,Strength Split,"Back/arms (25m), Chest (15m), Abs (5m)",370
+41,93,flexibility,beginner,30,Low-Impact Mobility,"Ankle rolls, shoulder openers, seated cat-cow, breathing",150
+27,73,weight_loss,intermediate,40,Indoor Cardio + Abs,"20m jumping jacks, 15m crunches, 5m plank",330
+30,77,muscle_gain,advanced,55,Strength + Cardio Hybrid,"25m weights, 20m HIIT, 10m cooldown",460
+26,72,flexibility,intermediate,45,Stretch & Recover,"Full body foam rolling, hamstring & hip openers",170
+33,81,weight_loss,advanced,60,Power Burn Mix,"HIIT, weighted lunges, rowing machine, cooldown",530
+39,94,flexibility,intermediate,50,Yoga for Runners,"Leg focus stretches, balance poses, hip mobility",190
+35,88,weight_loss,intermediate,45,Stair Climber Routine,"30 mins stair climbing + 15 mins mobility",400
+28,74,muscle_gain,beginner,40,Bodyweight Strength Start,"Push-ups, lunges, planks, superman holds",300
+42,98,weight_loss,beginner,35,Walking & Breathing,"15 mins slow walking, 10 mins box breathing, 10 mins mobility",200
+31,69,flexibility,advanced,60,Yin Yoga Flow,"Deep poses (2-3 min each), full relaxation",220
